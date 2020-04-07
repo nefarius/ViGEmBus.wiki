@@ -7,4 +7,4 @@ Before installing the bus driver on **Windows 7** (x86 or x64) the following 3rd
   - 🔒 [Security Update for Windows 7 (KB3033929)](https://www.microsoft.com/en-us/download/details.aspx?id=46078)
   - 🔒 [Security Update for Windows 7 for x64-based Systems (KB3033929)](https://www.microsoft.com/en-us/download/details.aspx?id=46148)
 
-These steps are **not necessary for Windows 8.1 or 10!**
+These steps are **not necessary for Windows 8.1 or 10!** The necessary Xbox 360 drivers and necessary updates are already shipped with newer Windows versions.
